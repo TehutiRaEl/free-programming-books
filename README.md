@@ -1,3 +1,6 @@
+<!-- Sovereign Hive Knowledge Source | Curated free programming books and courses | Queen: THEHIVE :8080 -->
+> **Sovereign Hive Knowledge Source** — Curated library of free programming books, courses, and resources for the hive's learning foundation.
+
 # List of Free Learning Resources In Many Languages
 
 <div align="center" markdown="1">
