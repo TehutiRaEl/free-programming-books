@@ -1,6 +1,8 @@
 <!-- Sovereign Hive Knowledge Source | Curated free programming books and courses | Queen: THEHIVE :8080 -->
 > **Sovereign Hive Knowledge Source** — Curated library of free programming books, courses, and resources for the hive's learning foundation.
 
+> This repository participates in the Sovereign Hive governance convention defined upstream in [TehutiRaEl/THEHIVE](https://github.com/TehutiRaEl/THEHIVE/blob/claude/session-continuation-owj5wr/docs/GOVERNANCE.md). As a documentation-only repository it does not carry CI gates or a local role catalog.
+
 # List of Free Learning Resources In Many Languages
 
 <div align="center" markdown="1">
